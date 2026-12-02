@@ -1,0 +1,6 @@
+{
+  "name": "MARQ — Miguel Ángel Restrepo Quintero | Portafolio",
+  "description": "Portafolio interactivo de diseño gráfico, identidad visual, diseño publicitario, empaques y comunicación visual para marcas por Miguel Ángel Restrepo Quintero (MARQ).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
