@@ -97,7 +97,11 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
                 Nestlé es la empresa de alimentos y bebidas más grande del mundo, con más de 150 años
                 de historia y presencia en más de 180 países. Se caracteriza por crear productos que
                 forman parte del día a día de millones de personas, especialmente en categorías como
-                cereales, chocolates, lácteos, alimentos infantiles y bebidas.
+                cereales, chocolates, lácteos, alimentos infantiles y bebidas. Además, la compañía
+                destaca por su constante innovación en nutrición, altos estándares de calidad y
+                compromiso con el bienestar familiar. Al impulsar propuestas frescas como Mr. Mitt,
+                Nestlé une su trayectoria global con el encanto de una marca cercana para
+                transformar cada desayuno en un momento especial.
               </p>
             </motion.article>
 
@@ -122,7 +126,8 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
                 con sabores de trigo. La propuesta llamó la atención de Nestlé, que decidió asociarse
                 con Mr. Mit para llevar su creatividad a un público más amplio. Juntos, construyeron
                 una marca que no solo vende cereal, sino momentos únicos para empezar el día con
-                energía y una sonrisa.
+                energía y una sonrisa. Su carácter alegre y nostálgico convierte cada caja en una
+                experiencia memorable.
               </p>
             </motion.article>
           </div>
@@ -142,7 +147,7 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
             <h4 className="font-display text-2xl text-[#111111] sm:text-[28px]">
               Publico Objetivo:
             </h4>
-            <p className="mt-3 max-w-[75ch] font-body text-[23px] leading-relaxed text-[#111111] sm:text-2xl">
+            <p className="mt-3 max-w-[75ch] font-body text-[23px] leading-relaxed text-[#111111]">
               El publico dirigido son los padres de los niños entre 8 y 14 años, ya que es la edad
               en la que estan los niños viendo programas animados, y la semejanza de “Mr. Mit” con
               los Carton.
@@ -154,7 +159,7 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
               <h4 className="font-display text-2xl text-[#111111] sm:text-[28px]">
                 Nombre del producto:
               </h4>
-              <p className="mt-3 max-w-[38ch] font-body text-[23px] leading-relaxed text-[#111111] sm:text-2xl">
+              <p className="mt-3 max-w-[38ch] font-body text-[23px] leading-relaxed text-[#111111]">
                 Mr. Mit es el nombre del producto y del personaje, un nombre facil de recordar y
                 clasico.
               </p>
@@ -204,14 +209,14 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
 
                 {/* Bell MT specimen */}
                 <div className="font-bell text-right text-[#111111]">
-                  <p className="text-xl sm:text-2xl">Bell MT.</p>
-                  <p className="mt-1 text-lg tracking-wide break-words sm:text-2xl">
+                  <p className="text-[23px]">Bell MT.</p>
+                  <p className="mt-1 text-[23px] tracking-wide break-words">
                     ABCDEFGHIJKLMNOPQRSTUVWXYZ
                   </p>
-                  <p className="text-lg tracking-wide break-words sm:text-2xl">
+                  <p className="text-[23px] tracking-wide break-words">
                     abcdefghijklmnopqrstuvwxyz
                   </p>
-                  <p className="text-lg tracking-wider sm:text-2xl">1234567890</p>
+                  <p className="text-[23px] tracking-wider">1234567890</p>
                 </div>
               </div>
             </div>
@@ -266,7 +271,7 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
             </div>
 
             <div className="mt-10 grid grid-cols-1 items-center gap-6 md:grid-cols-2">
-              <h4 className="font-display text-2xl text-[#F7E93E] sm:text-3xl">
+              <h4 className="font-display text-[44.5px] text-[#F7E93E]">
                 Paleta de Colores
               </h4>
               <p className="font-body text-[23px] leading-relaxed text-[#111111]">
@@ -286,7 +291,7 @@ export const IdentityWireframe: React.FC<IdentityWireframeProps> = ({
         }}
       >
         <div className="mx-auto max-w-[1240px]">
-          <h4 className="font-display text-center text-2xl text-[#EB587A] sm:text-3xl">
+          <h4 className="font-display text-center text-2xl text-[#d9eb58] sm:text-3xl">
             Proceso de creacion del personaje
           </h4>
 

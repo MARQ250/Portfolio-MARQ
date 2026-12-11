@@ -138,19 +138,19 @@ export const SOCIAL_LINKS = [
   {
     id: 'x',
     label: 'X (Twitter)',
-    href: 'https://x.com',
+    href: 'https://x.com/shrimp_marq',
     icon: '/assets/extracted/icon-x.png',
   },
   {
     id: 'instagram',
     label: 'Instagram',
-    href: 'https://www.instagram.com',
+    href: 'https://www.instagram.com/restrepo.marq/',
     icon: '/assets/extracted/icon-instagram.png',
   },
   {
     id: 'behance',
     label: 'Behance',
-    href: 'https://www.behance.net',
+    href: 'https://www.behance.net/miguel2restrep',
     icon: '/assets/extracted/icon-behance.png',
   },
 ];

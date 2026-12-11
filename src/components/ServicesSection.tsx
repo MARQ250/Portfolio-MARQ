@@ -72,7 +72,11 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
               {/* Banner Header */}
               <div
                 className={`relative overflow-hidden transition-shadow duration-300 ${
-                  isOpen && service.id !== 'identidad'
+                  isOpen &&
+                  service.id !== 'identidad' &&
+                  service.id !== 'publicitario' &&
+                  service.id !== 'empaques' &&
+                  service.id !== 'comunicacion'
                     ? 'shadow-[inset_0_-2px_0_rgba(17,17,17,0.18)]'
                     : ''
                 }`}
@@ -84,7 +88,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   aria-hidden="true"
                   referrerPolicy="no-referrer"
                   className={`pointer-events-none absolute inset-0 h-full w-full object-cover mix-blend-multiply transition-opacity duration-300 ${
-                    isOpen && service.id === 'identidad' ? 'opacity-0' : 'opacity-30'
+                    isOpen &&
+                    (service.id === 'identidad' ||
+                      service.id === 'publicitario' ||
+                      service.id === 'empaques' ||
+                      service.id === 'comunicacion')
+                      ? 'opacity-0'
+                      : 'opacity-30'
                   }`}
                 />
                 <div
@@ -94,7 +104,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                     background:
                       isOpen && service.id === 'identidad'
                         ? 'linear-gradient(180deg, #FBD067 0%, #F9E078 55%, #F8E882 100%)'
-                        : service.headerGradient,
+                        : isOpen && service.id === 'publicitario'
+                          ? 'linear-gradient(180deg, #D56667 0%, #C65C5F 55%, #B9575A 100%)'
+                          : isOpen && service.id === 'empaques'
+                            ? 'linear-gradient(180deg, #138284 0%, #519C9A 55%, #8FB6B0 100%)'
+                            : isOpen && service.id === 'comunicacion'
+                              ? 'linear-gradient(180deg, #8E9ECF 0%, #AFB8D2 55%, #CFD1D4 100%)'
+                              : service.headerGradient,
                   }}
                 />
 
@@ -167,19 +183,19 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                     {renderWireframe(service.id)}
 
                     {/* Bottom close control for long wireframes */}
-                    <div className="flex justify-center border-t border-[#111111]/10 bg-[#EFEADC] py-3">
+                    <div className="flex justify-center border-t border-[#111111]/10 bg-[#EFEADC] px-4 py-5 sm:py-6">
                       <button
                         type="button"
                         onClick={() => toggleService(service.id)}
-                        className="font-body inline-flex cursor-pointer items-center gap-2 rounded-full px-4 py-1.5 text-sm font-semibold text-[#111111] transition-colors hover:bg-[#111111]/10 active:scale-95"
+                        className="font-body inline-flex cursor-pointer items-center gap-3.5 rounded-full px-7 py-3 text-[19px] font-semibold text-[#111111] transition-colors hover:bg-[#111111]/10 active:scale-95 sm:px-8 sm:py-3.5 sm:text-[23px]"
                       >
                         <span>Cerrar {service.title}</span>
                         <svg
-                          width="14"
-                          height="10"
+                          width="22"
+                          height="16"
                           viewBox="0 0 32 22"
                           fill="none"
-                          className="rotate-180"
+                          className="shrink-0 rotate-180"
                           aria-hidden="true"
                         >
                           <path d="M16 21L1 1H31L16 21Z" fill="#111111" />
@@ -193,8 +209,6 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
           );
         })}
       </div>
-
-      <div className="h-8 bg-[#EFEADC] sm:h-12" aria-hidden="true" />
     </section>
   );
 };

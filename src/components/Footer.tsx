@@ -7,7 +7,7 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onScrollTop }) => {
   return (
-    <footer className="w-full bg-[#FF717F] px-5 py-4 sm:px-10 lg:px-14">
+    <footer className="sticky bottom-0 z-40 w-full bg-[#FF717F] px-5 py-3 shadow-[0_-2px_10px_rgba(28,25,25,0.12)] sm:px-10 md:py-3.5 lg:px-14">
       <div className="mx-auto flex max-w-[1380px] flex-wrap items-center justify-between gap-4">
         <p className="font-body text-[23px] font-semibold text-[#1C1919]">
           MARQ · Miguel Ángel Restrepo Quintero

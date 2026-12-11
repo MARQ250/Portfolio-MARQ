@@ -10,12 +10,7 @@ interface ContactSectionProps {
 export const ContactSection: React.FC<ContactSectionProps> = ({ highlightTrigger }) => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [selectedServices, setSelectedServices] = useState<string[]>([
-    'Diseño de identidad visual',
-    'Diseño publicitario',
-    'Diseño de empaques',
-    'Diseño visual para marcas',
-  ]);
+  const [selectedServices, setSelectedServices] = useState<string[]>([]);
   const [message, setMessage] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -46,6 +41,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ highlightTrigger
     setSubmitted(false);
     setName('');
     setEmail('');
+    setSelectedServices([]);
     setMessage('');
     setErrorMsg(null);
   };
@@ -186,15 +182,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ highlightTrigger
                           className={`flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-sm border transition-all duration-150 active:scale-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1C1919] ${
                             checked
                               ? 'border-[#B6C4DE] bg-white text-[#6C88BE]'
-                              : 'border-[#B6C4DE] bg-white/85 text-transparent hover:bg-white'
+                              : 'border-[#B6C4DE] bg-white/85 hover:bg-white'
                           }`}
                         >
-                          <Check className="h-5 w-5 stroke-[2.5]" aria-hidden="true" />
+                          {checked && <Check className="h-5 w-5 stroke-[2.5]" aria-hidden="true" />}
                         </button>
-                        <span
-                          onClick={() => toggleService(service)}
-                          className="font-body text-[23px] font-bold text-[#111111] transition-colors group-hover:text-[#1C1919]/80"
-                        >
+                        <span className="font-body text-[23px] font-bold text-[#111111] transition-colors group-hover:text-[#1C1919]/80">
                           {service}
                         </span>
                       </label>

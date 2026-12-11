@@ -18,7 +18,7 @@
   }
 
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
     background-color: var(--marq-cream);
     color: var(--marq-ink);
   }

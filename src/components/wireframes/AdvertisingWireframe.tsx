@@ -13,7 +13,7 @@ export const AdvertisingWireframe: React.FC<AdvertisingWireframeProps> = ({ onOp
       <div
         className="px-5 py-7 sm:px-10 md:px-14"
         style={{
-          background: 'linear-gradient(180deg, #B25157 0%, #B8595D 65%, #9B4B4E 100%)',
+          background: 'linear-gradient(180deg, #B9575A 0%, #B25157 50%, #9B4B4E 100%)',
         }}
       >
         <div className="mx-auto max-w-[1240px] space-y-4 font-body text-[23px] leading-relaxed text-[#111111]">

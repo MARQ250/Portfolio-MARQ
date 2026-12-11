@@ -54,9 +54,6 @@ export const PackagingWireframe: React.FC<PackagingWireframeProps> = ({ onOpenLi
       {/* Diseño Final Panel */}
       <div className="bg-[#393B76] px-4 py-8 sm:px-10 sm:py-10">
         <div className="mx-auto max-w-[1240px]">
-          <h4 className="font-display mb-5 text-center text-3xl text-white sm:text-4xl">
-            Diseño Final
-          </h4>
           <motion.button
             type="button"
             whileHover={{ scale: 1.01 }}
